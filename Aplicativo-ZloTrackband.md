@@ -93,7 +93,7 @@ Após o login, o responsável é direcionado para a tela inicial, onde pode visu
 
 ### 3. Perfil
 
-O responsável pode acessar seu perfil a qualquer momento e alterar seus dados pessoais (nome, e-mail, etc.).
+O responsável pode acessar seu perfil a qualquer momento e alterar seus dados pessoais.
 
 ### 4. Interação com a Pulseira
 
@@ -101,7 +101,7 @@ Ao editar ou manipular os dados de um dependente, o aplicativo solicita que o re
 
 ### 5. Notificações
 
-O responsável pode acessar suas notificações e ficar informado sobre atividades ou atualizações relacionadas aos dependentes ou ao perfil.
+O responsável pode acessar suas notificações e ficar informado sobre atividades ou atualizações relacionadas aos dependentes.
 
 ### 6. Mapa de Localizações
 
@@ -122,7 +122,7 @@ testeNfcZlo/
 │   ├── screens/              # Telas do aplicativo
 │   ├── navigation/           # Navegação do aplicativo
 │   ├── services/             # Serviços para chamadas de APIs externas
-│   ├── urls.js               # Arquivo com as URLs utilizadas nas APIs
+│   ├── urls/                 # Arquivo com as URLs utilizadas nas APIs
 │   ├── App.js                # Componente principal
 │   ├── index.js              # Ponto de entrada do aplicativo
 ├── package.json
@@ -132,24 +132,6 @@ testeNfcZlo/
 
 ---
 
-## Contribuindo
+## Autenticação
 
-Sinta-se à vontade para contribuir com o projeto! Para isso, siga estas etapas:
-
-1. Faça um fork deste repositório.
-2. Crie uma nova branch com a sua feature ou correção:
-   ```bash
-   git checkout -b minha-feature
-   ```
-3. Faça as modificações e adicione testes, se necessário.
-4. Commit suas alterações:
-   ```bash
-   git commit -m "Adicionando nova funcionalidade"
-   ```
-5. Envie suas alterações para o repositório remoto:
-   ```bash
-   git push origin minha-feature
-   ```
-6. Abra um pull request no GitHub para que suas alterações sejam revisadas.
-
----
+Todo o fluxo possui monitoração constante por Token JWT providenciado pelo serviço de autenticação. Caso o token expire, o usuário é redirecionado para a tela de login para atualizar o seu token novamente.
