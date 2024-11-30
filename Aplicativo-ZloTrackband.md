@@ -135,3 +135,13 @@ testeNfcZlo/
 ## Autenticação
 
 Todo o fluxo possui monitoração constante por Token JWT providenciado pelo serviço de autenticação. Caso o token expire, o usuário é redirecionado para a tela de login para atualizar o seu token novamente.
+
+## Componentes
+
+Os componentes principais do aplicativo são: 
+
+- Header
+- Footer
+- Drawer
+
+Estes são utilizados em grande parte das telas, mantendo o fluxo coerente e ágil.
