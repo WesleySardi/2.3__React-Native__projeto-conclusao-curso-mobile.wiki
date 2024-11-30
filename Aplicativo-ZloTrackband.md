@@ -12,6 +12,7 @@ Este é o aplicativo **ZloTrackband**, desenvolvido para gerenciar as pulseiras 
 - **Interação com Pulseira:** O aplicativo solicita a inserção de uma URL no chip NFC da pulseira ao manipular os dados de dependentes.
 - **Notificações:** O responsável pode acessar as notificações da conta.
 - **Mapa de Localizações:** Exibe um mapa com as últimas localizações do dependente.
+- **Trocar senha:** Permite o usuário alterar a senha, por meio de uma confirmação de código pelo e-mail.
 
 ---
 
@@ -107,6 +108,10 @@ O responsável pode acessar suas notificações e ficar informado sobre atividad
 
 O aplicativo exibe um mapa com as últimas localizações registradas dos dependentes. A localização é atualizada e visível para o responsável em tempo real.
 
+### 7. Alteração de Senha
+
+O responsável pode alterar a senha caso insira o código que é enviado para o seu e-mail. Ao alterar a senha ele é redirecionado à Home para continuar o fluxo.
+
 ---
 
 ## Estrutura de Pastas
@@ -145,3 +150,7 @@ Os componentes principais do aplicativo são:
 - Drawer
 
 Estes são utilizados em grande parte das telas, mantendo o fluxo coerente e ágil.
+
+# Conclusão
+
+As informações acima mostram a estrutura do aplicativo e como ele funciona se relacionando com os outros serviços.
