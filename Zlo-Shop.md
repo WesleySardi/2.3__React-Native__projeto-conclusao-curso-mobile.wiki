@@ -121,10 +121,13 @@ testeNfcZlo/
 │   ├── components/           # Componentes React Native
 │   ├── screens/              # Telas do aplicativo
 │   ├── navigation/           # Navegação do aplicativo
+│   ├── services/             # Serviços para chamadas de APIs externas
+│   ├── urls.js               # Arquivo com as URLs utilizadas nas APIs
 │   ├── App.js                # Componente principal
 │   ├── index.js              # Ponto de entrada do aplicativo
 ├── package.json
 └── README.md
+
 ```
 
 ---
@@ -150,7 +153,3 @@ Sinta-se à vontade para contribuir com o projeto! Para isso, siga estas etapas:
 6. Abra um pull request no GitHub para que suas alterações sejam revisadas.
 
 ---
-
-## Licença
-
-Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
