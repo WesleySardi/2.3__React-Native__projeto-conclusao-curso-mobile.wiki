@@ -9,15 +9,7 @@
 
 
 
-## Componentes
 
-Os componentes principais do aplicativo são: 
-
-- Header
-- Footer
-- Drawer
-
-Estes são utilizados em grande parte das telas, mantendo o fluxo coerente e ágil.
 
 # Casos de Uso - Aplicativo ZloTrackband
 
