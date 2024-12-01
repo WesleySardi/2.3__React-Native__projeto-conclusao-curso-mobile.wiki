@@ -5,28 +5,7 @@
 
 
 
-## Estrutura de Pastas
 
-Aqui está a estrutura de pastas do projeto:
-
-```
-testeNfcZlo/
-├── android/                  # Configurações e arquivos do Android
-├── ios/                      # Configurações e arquivos do iOS
-├── src/
-│   ├── components/           # Componentes React Native
-│   ├── screens/              # Telas do aplicativo
-│   ├── navigation/           # Navegação do aplicativo
-│   ├── services/             # Serviços para chamadas de APIs externas
-│   ├── urls/                 # Arquivo com as URLs utilizadas nas APIs
-│   ├── App.js                # Componente principal
-│   ├── index.js              # Ponto de entrada do aplicativo
-├── package.json
-└── README.md
-
-```
-
----
 
 ## Autenticação
 
