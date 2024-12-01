@@ -1,6 +1,6 @@
-# Bem-vindo à Wiki do ZloShop - Front-end
+# Bem-vindo à Wiki do Aplicativo Zlo
 
-A página é responsável por gerenciar toda a lógica de compra da pulseira, projetada para gerar o fluxo de compra da pulseira até instalar o aplicativo de configuração. Este front-end oferece funcionalidades como envio de e-mail com QR Code e opção de download do aplicativo, operando com foco em eficiência e escalabilidade.
+A página é responsável por gerenciar toda a lógica com manipulação de dependentes, projetada para gerar o fluxo de criação/edição de dependentes até configuração da pulseira. Este aplicativo oferece funcionalidades de cadastro de responsáveis e gerenciamento de dependentes, além de interagir diretamente com a pulseira com chip NFC, preparando ela para a página WEB poder consumir os dados corretamente.
 
 ## Estrutura da Wiki
 
