@@ -1,22 +1,6 @@
 
 
-## Instalação
 
-Siga as etapas abaixo para rodar o projeto localmente:
-
-### 1. Clonar o repositório
-
-Primeiro, faça o clone do repositório para o seu ambiente local:
-
-```bash
-git clone https://github.com/WesleySardi/projeto-conclusao-curso-mobile.git
-```
-
-### 2. Navegar até a pasta do projeto
-
-```bash
-cd projeto-conclusao-curso-mobile
-```
 
 ### 3. Instalar as dependências
 
