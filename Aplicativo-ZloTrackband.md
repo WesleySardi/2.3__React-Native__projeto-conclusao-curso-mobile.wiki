@@ -3,42 +3,7 @@
 
 
 
-## Fluxo de Uso
 
-### 1. Cadastro/Esqueceu a Senha/Login
-
-Ao iniciar o aplicativo, o responsável deve se cadastrar ou fazer login com suas credenciais. Caso tenha esquecido a senha, há uma opção de recuperação.
-
-### 2. Home - Gerenciar Dependentes
-
-Após o login, o responsável é direcionado para a tela inicial, onde pode visualizar uma lista de dependentes cadastrados. O responsável pode:
-
-- **Cadastrar um novo dependente**
-- **Editar dados de um dependente**
-- **Excluir um dependente**
-- **Trocar o dependente**
-
-### 3. Perfil
-
-O responsável pode acessar seu perfil a qualquer momento e alterar seus dados pessoais.
-
-### 4. Interação com a Pulseira
-
-Ao editar ou manipular os dados de um dependente, o aplicativo solicita que o responsável insira uma **URL** no chip NFC da pulseira. O NFC é gerenciado pelo **React Native NFC Manager**.
-
-### 5. Notificações
-
-O responsável pode acessar suas notificações e ficar informado sobre atividades ou atualizações relacionadas aos dependentes.
-
-### 6. Mapa de Localizações
-
-O aplicativo exibe um mapa com as últimas localizações registradas dos dependentes. A localização é atualizada e visível para o responsável em tempo real.
-
-### 7. Alteração de Senha
-
-O responsável pode alterar a senha caso insira o código que é enviado para o seu e-mail. Ao alterar a senha ele é redirecionado à Home para continuar o fluxo.
-
----
 
 ## Estrutura de Pastas
 
