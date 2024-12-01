@@ -1,0 +1,1 @@
+Todo o fluxo possui monitoração constante por Token JWT providenciado pelo serviço de autenticação. Caso o token expire, o usuário é redirecionado para a tela de login para atualizar o seu token novamente.
