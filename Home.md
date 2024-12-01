@@ -4,12 +4,12 @@ A página é responsável por gerenciar toda a lógica com manipulação de depe
 
 ## Estrutura da Wiki
 
-1. [Zlo Shop](1.-Zlo-Shop)
-2. [Iniciar a instalação](2.-Iniciar-a-instalação)
-4. [Casos de Uso para a Página de Vendas](3.-Casos-de-Uso-para-a-Página-de-Vendas-ZloTrackband)
+1. [Home](9.-Diagramas-de-Sistema)
+2. [Visão Geral](1.-Zlo-Shop)
+3. [Instalação](2.-Iniciar-a-instalação)
+4. [Fluxo de uso](3.-Casos-de-Uso-para-a-Página-de-Vendas-ZloTrackband)
 5. [Estrutura de Pastas](4.-Estrutura-de-Pastas)
-6. [Fluxo de Compra](5.-Fluxo-de-Compra)
-7. [Modelagem C4](6.-Modelo-C4)
-8. [Tecnologias Utilizadas](7.-Tecnologias-Utilizadas)
-9. [Relatório de Qualidade](8.-Relatório-de-Qualidade)
-10. [Diagramas de Sistema](9.-Diagramas-de-Sistema)
+6. [Autenticação](5.-Fluxo-de-Compra)
+7. [Componentes](6.-Modelo-C4)
+8. [Casos de uso](7.-Tecnologias-Utilizadas)
+9. [Tecnologias Utilizadas](8.-Relatório-de-Qualidade)
