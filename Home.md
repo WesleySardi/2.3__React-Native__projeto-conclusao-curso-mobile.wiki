@@ -5,7 +5,7 @@ A página é responsável por gerenciar toda a lógica com manipulação de depe
 ## Estrutura da Wiki
 
 1. [Home](Home)
-2. [Visão Geral](2.Visão-Geral)
+2. [Visão Geral](2.-Visão-Geral)
 3. [Instalação](3.-Instalação)
 4. [Fluxo de uso](4.-Fluxo-de-uso)
 5. [Estrutura de Pastas](5.-Estrutura-de-Pastas)
