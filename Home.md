@@ -14,4 +14,5 @@ A página é responsável por gerenciar toda a lógica com manipulação de depe
 8. [Casos de uso](7.-Casos-de-uso)
 9. [Tecnologias Utilizadas](8.-Tecnologias-Utilizadas)
 10. [Relatório de Qualidade](9.-Relatório-de-Qualidade)
-11. [Modelo C4](Modelo-C4)
+11. [Diagramas de Sistemas](Diagramas-de-Sistemas)
+12. [Modelo C4](Modelo-C4)
