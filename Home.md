@@ -16,3 +16,5 @@ A página é responsável por gerenciar toda a lógica com manipulação de depe
 10. [Relatório de Qualidade](9.-Relatório-de-Qualidade)
 11. [Diagramas de Sistemas](Diagramas-de-Sistemas)
 12. [Modelo C4](Modelo-C4)
+13. [Requisitos Funcionais e Não Funcionais](Requisitos-Funcionais-e-Não-Funcionais)
+14. [Como contribuir?](Modelo-C4)
