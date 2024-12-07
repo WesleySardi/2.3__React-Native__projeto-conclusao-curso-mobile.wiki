@@ -1,4 +1,4 @@
-# Bem-vindo à Wiki do Aplicativo Zlo
+# Bem-vindo
 
 A página é responsável por gerenciar toda a lógica com manipulação de dependentes, projetada para gerar o fluxo de criação/edição de dependentes até configuração da pulseira. Este aplicativo oferece funcionalidades de cadastro de responsáveis e gerenciamento de dependentes, além de interagir diretamente com a pulseira com chip NFC, preparando ela para a página WEB poder consumir os dados corretamente.
 
