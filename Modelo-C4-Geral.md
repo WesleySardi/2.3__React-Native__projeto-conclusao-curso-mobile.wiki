@@ -13,8 +13,7 @@ O diagrama de contexto fornece uma visão geral da aplicação, mostrando como e
 - Entender os fluxos de dados em alto nível.
 
 ### O que este diagrama agrega à aplicação?
-- Demonstra como o sistema interage com usuários, o microserviço de autenticação e o backend.
-- Mostra as dependências externas, como o sistema de gerenciamento de responsáveis.
+- Demonstra como o sistema interage com usuários.
 
 **Diagrama de Contexto:**
 
@@ -32,7 +31,7 @@ O diagrama de contêineres detalha os principais contêineres do sistema, como a
 
 ### O que este diagrama agrega à aplicação?
 - Explica como o frontend, backend e microserviços interagem para suportar as funcionalidades da aplicação.
-- Destaca a comunicação com o banco de dados PostgreSQL e o sistema externo de gerenciamento.
+- Destaca a comunicação com o banco de dados PostgreSQL.
 
 **Diagrama de Contêineres:**
 
@@ -49,7 +48,7 @@ O diagrama de componentes detalha a arquitetura interna de um contêiner especí
 - Facilitar a compreensão técnica para desenvolvedores.
 
 ### O que este diagrama agrega à aplicação?
-- Mostra como o **HubZlo Backend** está dividido em componentes como serviços REST, repositórios e camadas de negócio.
+- Mostra como a aplicação está dividida em componentes e camadas.
 - Ajuda a identificar pontos de interação, como o uso de serviços de autenticação pelo backend.
 
 **Diagrama de Componentes:**
@@ -64,7 +63,7 @@ O diagrama de componentes detalha a arquitetura interna de um contêiner especí
 O diagrama de código foca em um nível altamente detalhado, mostrando classes, métodos ou pacotes. Ele é opcional na modelagem C4 e útil principalmente para desenvolvedores.
 
 ### O que este diagrama agrega à aplicação?
-- Detalha a organização interna de um componente, como o gerenciamento de candidaturas no backend.
+- Detalha a organização interna de um componente, como o gerenciamento de dependentes no backend.
 - Permite um entendimento aprofundado da estrutura do código.
 
 **Diagramas de Código:**
@@ -73,7 +72,7 @@ O diagrama de código foca em um nível altamente detalhado, mostrando classes, 
 
 ![image](https://github.com/user-attachments/assets/0ae0ecdd-9096-453e-9c99-5cdfb14eb78e)
 
-Este diagrama descreve a estrutura e as interações entre os componentes relacionados ao gerenciamento de dependentes no sistema. Ele segue um padrão de camadas e destaca o uso de interfaces, serviços e exceções para manipulação dos dados.
+Este diagrama descreve a estrutura e as interações entre os componentes relacionados ao gerenciamento de dependentes no sistema. Ele segue um padrão de camadas, serviços e exceções para manipulação dos dados.
 
 ### **Componentes e Relacionamentos**
 
