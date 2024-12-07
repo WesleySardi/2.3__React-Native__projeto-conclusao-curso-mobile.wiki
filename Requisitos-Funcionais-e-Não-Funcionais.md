@@ -18,13 +18,13 @@
 
 4. **Notificações e Alertas**  
    4.1. O aplicativo deve receber notificações para alertar sobre interações com a pulseira do dependente.  
-   4.2. O aplicativo deve permitir a excluir notificações.
+   4.2. O aplicativo deve permitir excluir notificações.
 
 5. **Interface do Usuário**  
    5.1. O aplicativo deve apresentar um painel principal com resumo das informações de todos os dependentes cadastrados.  
-   5.2. O aplicativo deve disponibilizar relatórios sobre histórico de dados da pulseira (ex.: atividades, localização).
+   5.2. O aplicativo deve disponibilizar notificações sobre atividades da pulseira (ex.: atividades, localização).
 
-6. **Integração com Serviços Web**  
+6. **Integração com Serviços Web**
    6.1. O aplicativo deve integrar-se com o shop para sincronizar compras realizadas com o download do app.  
    6.2. O aplicativo deve gerar uma url encryptada para a página WEB consumir.
 
@@ -53,7 +53,7 @@
    5.2. O aplicativo deve oferecer suporte a múltiplos tipos de hardware.
 
 6. **Confiabilidade**  
-   6.2. Em caso de falha na autenticação JWT, o aplicativo deve encaminhar o usuário para login para fazer o login novamente.
+   6.2. Em caso de falha na autenticação JWT, o aplicativo deve encaminhar o usuário para a tela de login para fazer o login novamente.
 
 7. **Manutenibilidade**  
    7.1. O código do aplicativo deve ser modular para facilitar a inclusão de novas funcionalidades.  
