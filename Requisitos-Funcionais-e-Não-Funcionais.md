@@ -24,7 +24,7 @@
    5.1. O aplicativo deve apresentar um painel principal com resumo das informações de todos os dependentes cadastrados.  
    5.2. O aplicativo deve disponibilizar notificações sobre atividades da pulseira (ex.: atividades, localização).
 
-6. **Integração com Serviços Web**
+6. **Integração com Serviços Web**  
    6.1. O aplicativo deve integrar-se com o shop para sincronizar compras realizadas com o download do app.  
    6.2. O aplicativo deve gerar uma url encryptada para a página WEB consumir.
 
