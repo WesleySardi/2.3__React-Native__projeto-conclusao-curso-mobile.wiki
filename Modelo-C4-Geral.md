@@ -35,7 +35,7 @@ O diagrama de contêineres detalha os principais contêineres do sistema, como a
 
 **Diagrama de Contêineres:**
 
-![image](https://github.com/user-attachments/assets/7916f10d-9d60-45cb-8646-34b7d881ca46)
+![image](https://github.com/user-attachments/assets/cab80599-a0e1-4b7d-8aea-379a642eeca8)
 
 ---
 
@@ -53,7 +53,7 @@ O diagrama de componentes detalha a arquitetura interna de um contêiner especí
 
 **Diagrama de Componentes:**
 
-![image](https://github.com/user-attachments/assets/4538fc1a-be6d-4e62-9574-f7ffd2590874)
+![image](https://github.com/user-attachments/assets/b7bae5e2-f1cc-47c4-88af-328e4914614a)
 
 ---
 
