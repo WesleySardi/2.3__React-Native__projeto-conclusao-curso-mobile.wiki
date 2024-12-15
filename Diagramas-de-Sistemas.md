@@ -1,3 +1,3 @@
 ## Diagrama de arquitetura da aplicação:
 
-![Arquitetura-Mobile drawio](https://github.com/user-attachments/assets/023fe62a-ed3f-42f2-a02a-9440dc60e5d9)
+![image](https://github.com/user-attachments/assets/90e5375d-98c8-46d9-910b-38b47bd80862)
